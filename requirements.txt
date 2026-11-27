@@ -1,0 +1,1 @@
+pandas>=2.0\nnumpy>=1.24\nmatplotlib>=3.7\nseaborn>=0.12\nscipy>=1.10\n

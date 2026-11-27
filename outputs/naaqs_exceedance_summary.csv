@@ -1,0 +1,6 @@
+pollutant,24h_standard_ug_m3,valid_days,exceedance_days,exceedance_percent
+pm2_5,60,24,24,100.0
+pm10,100,24,24,100.0
+no2,80,24,9,37.5
+so2,80,24,5,20.83
+nh3,400,24,0,0.0
